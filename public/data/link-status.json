@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T10:34:49.295Z",
+  "checkedAt": "2026-11-29T10:34:03.611Z",
   "count": 315,
   "reachable": 306,
   "needsReview": 9,
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=368c1875-5ba1-42ae-8bc8-ea3f548ef59b"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=8a95a0d9-3f99-42c3-80de-8f7e1a53c6b0"
     },
     {
       "id": "nomadicmatt",
@@ -784,7 +784,7 @@
       "id": "ind-fash-uk-drapers",
       "url": "https://www.drapersonline.com/",
       "status": "reachable",
-      "httpStatus": 403
+      "httpStatus": 200
     },
     {
       "id": "ind-fash-jp-wwdj",
@@ -1050,7 +1050,7 @@
       "id": "edu-eu-futurelearn",
       "url": "https://www.futurelearn.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "edu-eu-fun",
