@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-01T19:28:00.343Z",
+  "checkedAt": "2026-12-03T00:39:25.237Z",
   "count": 315,
-  "reachable": 307,
-  "needsReview": 8,
+  "reachable": 305,
+  "needsReview": 10,
   "results": [
     {
       "id": "newneek",
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=345687c5-835e-4e24-8964-81929a56a99c"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=28ee5d75-2aad-403a-8a0c-9115d9697c44"
     },
     {
       "id": "nomadicmatt",
@@ -428,7 +428,7 @@
       "id": "library-of-congress",
       "url": "https://www.loc.gov/rss/",
       "status": "reachable",
-      "httpStatus": 429,
+      "httpStatus": 200,
       "finalUrl": "https://www.loc.gov/subscribe/"
     },
     {
@@ -785,7 +785,7 @@
       "id": "ind-fash-uk-drapers",
       "url": "https://www.drapersonline.com/",
       "status": "reachable",
-      "httpStatus": 403
+      "httpStatus": 200
     },
     {
       "id": "ind-fash-jp-wwdj",
@@ -931,8 +931,7 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1072,8 +1071,7 @@
     {
       "id": "edu-eu-iversity",
       "url": "https://iversity.org/",
-      "status": "reachable",
-      "httpStatus": 401
+      "status": "needs-review"
     },
     {
       "id": "edu-jp-jmooc",
