@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T03:19:22.289Z",
+  "checkedAt": "2026-12-05T10:53:09.819Z",
   "count": 315,
   "reachable": 304,
   "needsReview": 11,
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=a721e22f-5d07-4be9-8517-f385dcb04e8b"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=6284577c-9f9a-4ba1-a0f5-883151188caa"
     },
     {
       "id": "nomadicmatt",
@@ -287,7 +287,8 @@
     {
       "id": "hrinsight",
       "url": "https://www.hrinsight.co.kr/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "joseilbo",
@@ -451,8 +452,8 @@
     {
       "id": "usgs-news",
       "url": "https://www.usgs.gov/news/get-our-news/",
-      "status": "needs-review",
-      "httpStatus": 503
+      "status": "reachable",
+      "httpStatus": 403
     },
     {
       "id": "nist-rss",
@@ -784,7 +785,7 @@
       "id": "ind-fash-uk-drapers",
       "url": "https://www.drapersonline.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "ind-fash-jp-wwdj",
@@ -809,8 +810,9 @@
     {
       "id": "ind-pharma-de-pei",
       "url": "https://www.pei.de/EN/home/home-node.html",
-      "status": "reachable",
-      "httpStatus": 403
+      "status": "needs-review",
+      "httpStatus": 400,
+      "finalUrl": "https://www.pei.de/error_path/400.html?al_req_id=axPsdHjD-16TG1kTUt9KtQAAB88"
     },
     {
       "id": "ind-pharma-uk-mhra",
@@ -930,8 +932,7 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1605,9 +1606,7 @@
     {
       "id": "cat-job-kr-work24",
       "url": "https://www.work24.go.kr/",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.work24.go.kr/cm/main.do"
+      "status": "needs-review"
     },
     {
       "id": "cat-job-kr-kostat",
@@ -1637,8 +1636,8 @@
     {
       "id": "cat-cul-gutenberg",
       "url": "https://www.gutenberg.org/",
-      "status": "needs-review",
-      "httpStatus": 503
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "cat-cul-archive-texts",
