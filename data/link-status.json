@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T10:53:09.819Z",
+  "checkedAt": "2026-12-06T10:32:26.435Z",
   "count": 315,
   "reachable": 304,
   "needsReview": 11,
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=6284577c-9f9a-4ba1-a0f5-883151188caa"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=ad5a5457-470e-41b8-8943-d54c9d501add"
     },
     {
       "id": "nomadicmatt",
@@ -294,8 +294,7 @@
       "id": "joseilbo",
       "url": "https://joseilbo.com/",
       "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.joseilbo.com/index.php"
+      "httpStatus": 403
     },
     {
       "id": "ikpnews",
@@ -785,7 +784,7 @@
       "id": "ind-fash-uk-drapers",
       "url": "https://www.drapersonline.com/",
       "status": "reachable",
-      "httpStatus": 403
+      "httpStatus": 200
     },
     {
       "id": "ind-fash-jp-wwdj",
@@ -810,9 +809,8 @@
     {
       "id": "ind-pharma-de-pei",
       "url": "https://www.pei.de/EN/home/home-node.html",
-      "status": "needs-review",
-      "httpStatus": 400,
-      "finalUrl": "https://www.pei.de/error_path/400.html?al_req_id=axPsdHjD-16TG1kTUt9KtQAAB88"
+      "status": "reachable",
+      "httpStatus": 403
     },
     {
       "id": "ind-pharma-uk-mhra",
@@ -932,7 +930,8 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1278,8 +1277,7 @@
     {
       "id": "art-kr-museumgo",
       "url": "https://www.emuseum.go.kr/",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "art-kr-artsy-kr-designdb",
@@ -1517,8 +1515,7 @@
     {
       "id": "cat-law-kr-law",
       "url": "https://www.law.go.kr/",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "cat-law-kr-assembly",
