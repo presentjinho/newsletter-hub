@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-06T10:32:26.435Z",
+  "checkedAt": "2026-12-07T11:44:16.170Z",
   "count": 315,
-  "reachable": 304,
-  "needsReview": 11,
+  "reachable": 308,
+  "needsReview": 7,
   "results": [
     {
       "id": "newneek",
@@ -117,7 +117,7 @@
       "id": "yozm-it",
       "url": "https://yozm.wishket.com/magazine/",
       "status": "reachable",
-      "httpStatus": 405
+      "httpStatus": 200
     },
     {
       "id": "disquiet",
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=ad5a5457-470e-41b8-8943-d54c9d501add"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=87af743e-c330-4070-ab39-9603ed02c5e3"
     },
     {
       "id": "nomadicmatt",
@@ -270,7 +270,7 @@
       "id": "foreign-affairs",
       "url": "https://www.foreignaffairs.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 429
     },
     {
       "id": "petapixel",
@@ -294,7 +294,8 @@
       "id": "joseilbo",
       "url": "https://joseilbo.com/",
       "status": "reachable",
-      "httpStatus": 403
+      "httpStatus": 200,
+      "finalUrl": "https://www.joseilbo.com/index.php"
     },
     {
       "id": "ikpnews",
@@ -574,7 +575,7 @@
       "id": "world-bank-open-data",
       "url": "https://data.worldbank.org/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "quanta-magazine",
@@ -665,8 +666,8 @@
     {
       "id": "ind-auto-cn-gasgoo",
       "url": "https://autonews.gasgoo.com/",
-      "status": "needs-review",
-      "httpStatus": 468
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "ind-fin-us-wsj",
@@ -715,7 +716,7 @@
       "id": "ind-ene-sa-argaam",
       "url": "https://www.argaam.com/en",
       "status": "reachable",
-      "httpStatus": 202
+      "httpStatus": 200
     },
     {
       "id": "ind-ene-de-bundesnetz",
@@ -795,9 +796,8 @@
     {
       "id": "ind-pharma-us-fda",
       "url": "https://www.fda.gov/news-events",
-      "status": "needs-review",
-      "httpStatus": 404,
-      "finalUrl": "https://www.fda.gov/apology_objects/abuse-detection-apology.html"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "ind-pharma-ch-swissmedic",
@@ -930,8 +930,7 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1052,7 +1051,7 @@
       "id": "edu-eu-futurelearn",
       "url": "https://www.futurelearn.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "edu-eu-fun",
@@ -1277,7 +1276,8 @@
     {
       "id": "art-kr-museumgo",
       "url": "https://www.emuseum.go.kr/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "art-kr-artsy-kr-designdb",
@@ -1371,7 +1371,7 @@
       "id": "cat-news-eu-europarl",
       "url": "https://www.europarl.europa.eu/news/en",
       "status": "reachable",
-      "httpStatus": 202
+      "httpStatus": 200
     },
     {
       "id": "cat-news-un",
@@ -1490,8 +1490,7 @@
       "id": "cat-env-unep",
       "url": "https://www.unep.org/",
       "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.unep.org/en"
+      "httpStatus": 403
     },
     {
       "id": "cat-env-ipcc",
@@ -1515,7 +1514,8 @@
     {
       "id": "cat-law-kr-law",
       "url": "https://www.law.go.kr/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "cat-law-kr-assembly",
@@ -1603,7 +1603,9 @@
     {
       "id": "cat-job-kr-work24",
       "url": "https://www.work24.go.kr/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.work24.go.kr/cm/main.do"
     },
     {
       "id": "cat-job-kr-kostat",
