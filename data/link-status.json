@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T11:44:16.170Z",
+  "checkedAt": "2026-12-08T13:23:26.041Z",
   "count": 315,
   "reachable": 308,
   "needsReview": 7,
@@ -117,7 +117,7 @@
       "id": "yozm-it",
       "url": "https://yozm.wishket.com/magazine/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 405
     },
     {
       "id": "disquiet",
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=87af743e-c330-4070-ab39-9603ed02c5e3"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=33464529-1e53-40ad-ba78-c865356811ee"
     },
     {
       "id": "nomadicmatt",
@@ -252,7 +252,7 @@
       "id": "ign",
       "url": "https://www.ign.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "rogerebert",
@@ -270,7 +270,7 @@
       "id": "foreign-affairs",
       "url": "https://www.foreignaffairs.com/",
       "status": "reachable",
-      "httpStatus": 429
+      "httpStatus": 200
     },
     {
       "id": "petapixel",
@@ -575,7 +575,7 @@
       "id": "world-bank-open-data",
       "url": "https://data.worldbank.org/",
       "status": "reachable",
-      "httpStatus": 403
+      "httpStatus": 200
     },
     {
       "id": "quanta-magazine",
@@ -716,7 +716,7 @@
       "id": "ind-ene-sa-argaam",
       "url": "https://www.argaam.com/en",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 202
     },
     {
       "id": "ind-ene-de-bundesnetz",
@@ -796,8 +796,9 @@
     {
       "id": "ind-pharma-us-fda",
       "url": "https://www.fda.gov/news-events",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review",
+      "httpStatus": 404,
+      "finalUrl": "https://www.fda.gov/apology_objects/abuse-detection-apology.html"
     },
     {
       "id": "ind-pharma-ch-swissmedic",
@@ -895,7 +896,7 @@
       "id": "ind-game-us-ign",
       "url": "https://www.ign.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "ind-game-jp-famitsu",
@@ -930,7 +931,8 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1051,7 +1053,7 @@
       "id": "edu-eu-futurelearn",
       "url": "https://www.futurelearn.com/",
       "status": "reachable",
-      "httpStatus": 403
+      "httpStatus": 200
     },
     {
       "id": "edu-eu-fun",
@@ -1371,7 +1373,7 @@
       "id": "cat-news-eu-europarl",
       "url": "https://www.europarl.europa.eu/news/en",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 202
     },
     {
       "id": "cat-news-un",
@@ -1490,7 +1492,8 @@
       "id": "cat-env-unep",
       "url": "https://www.unep.org/",
       "status": "reachable",
-      "httpStatus": 403
+      "httpStatus": 200,
+      "finalUrl": "https://www.unep.org/en"
     },
     {
       "id": "cat-env-ipcc",
