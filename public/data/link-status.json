@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-08T13:23:26.041Z",
+  "checkedAt": "2026-12-09T15:00:59.702Z",
   "count": 315,
-  "reachable": 308,
-  "needsReview": 7,
+  "reachable": 307,
+  "needsReview": 8,
   "results": [
     {
       "id": "newneek",
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=33464529-1e53-40ad-ba78-c865356811ee"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=442da2ae-67ad-4ef8-add1-397aa2b342c9"
     },
     {
       "id": "nomadicmatt",
@@ -931,8 +931,7 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1053,7 +1052,7 @@
       "id": "edu-eu-futurelearn",
       "url": "https://www.futurelearn.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "edu-eu-fun",
