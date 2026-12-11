@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-10T16:59:37.673Z",
+  "checkedAt": "2026-12-11T18:20:03.577Z",
   "count": 315,
-  "reachable": 305,
-  "needsReview": 10,
+  "reachable": 306,
+  "needsReview": 9,
   "results": [
     {
       "id": "newneek",
@@ -207,8 +207,7 @@
     {
       "id": "newstravel",
       "url": "https://www.newstravel.co.kr/",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "kinolights",
@@ -240,7 +239,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=e754ec58-782f-4c39-ad5c-f2a45bb0a035"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=96c9cfce-38ac-413f-9ab3-09fc686fec4a"
     },
     {
       "id": "nomadicmatt",
@@ -287,14 +286,14 @@
     {
       "id": "hrinsight",
       "url": "https://www.hrinsight.co.kr/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "joseilbo",
       "url": "https://joseilbo.com/",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.joseilbo.com/index.php"
+      "status": "needs-review",
+      "httpStatus": 599
     },
     {
       "id": "ikpnews",
@@ -828,7 +827,7 @@
       "id": "ind-space-us-nasa",
       "url": "https://www.nasa.gov/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 429
     },
     {
       "id": "ind-space-fr-esa",
@@ -930,7 +929,8 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1515,7 +1515,8 @@
     {
       "id": "cat-law-kr-law",
       "url": "https://www.law.go.kr/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "cat-law-kr-assembly",
