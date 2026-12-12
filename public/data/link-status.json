@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T18:20:03.577Z",
+  "checkedAt": "2026-12-12T17:00:50.659Z",
   "count": 315,
   "reachable": 306,
   "needsReview": 9,
@@ -207,7 +207,8 @@
     {
       "id": "newstravel",
       "url": "https://www.newstravel.co.kr/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "kinolights",
@@ -239,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=96c9cfce-38ac-413f-9ab3-09fc686fec4a"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=89df8a28-c89c-4448-ae70-662739281147"
     },
     {
       "id": "nomadicmatt",
@@ -292,8 +293,9 @@
     {
       "id": "joseilbo",
       "url": "https://joseilbo.com/",
-      "status": "needs-review",
-      "httpStatus": 599
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.joseilbo.com/index.php"
     },
     {
       "id": "ikpnews",
@@ -439,7 +441,7 @@
       "id": "nasa-official",
       "url": "https://www.nasa.gov/newsletters/",
       "status": "reachable",
-      "httpStatus": 429
+      "httpStatus": 200
     },
     {
       "id": "noaa-ocean-service",
@@ -808,8 +810,9 @@
     {
       "id": "ind-pharma-de-pei",
       "url": "https://www.pei.de/EN/home/home-node.html",
-      "status": "reachable",
-      "httpStatus": 403
+      "status": "needs-review",
+      "httpStatus": 400,
+      "finalUrl": "https://www.pei.de/error_path/400.html?al_req_id=ax19LUi2p5J7JBb6Z4hGRgAAAhc"
     },
     {
       "id": "ind-pharma-uk-mhra",
@@ -827,7 +830,7 @@
       "id": "ind-space-us-nasa",
       "url": "https://www.nasa.gov/",
       "status": "reachable",
-      "httpStatus": 429
+      "httpStatus": 200
     },
     {
       "id": "ind-space-fr-esa",
@@ -929,8 +932,7 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "ind-ag-nl-wageningen",
