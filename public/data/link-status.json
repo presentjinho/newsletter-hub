@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-12T17:00:50.659Z",
+  "checkedAt": "2026-12-13T16:07:59.186Z",
   "count": 315,
-  "reachable": 306,
-  "needsReview": 9,
+  "reachable": 305,
+  "needsReview": 10,
   "results": [
     {
       "id": "newneek",
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=89df8a28-c89c-4448-ae70-662739281147"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=060e486f-44d8-4800-a9cb-016c914ef202"
     },
     {
       "id": "nomadicmatt",
@@ -812,7 +812,7 @@
       "url": "https://www.pei.de/EN/home/home-node.html",
       "status": "needs-review",
       "httpStatus": 400,
-      "finalUrl": "https://www.pei.de/error_path/400.html?al_req_id=ax19LUi2p5J7JBb6Z4hGRgAAAhc"
+      "finalUrl": "https://www.pei.de/error_path/400.html?al_req_id=ax7CNNGLg39gc90SRdvQUgAAAdM"
     },
     {
       "id": "ind-pharma-uk-mhra",
@@ -932,7 +932,8 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -991,9 +992,7 @@
     {
       "id": "edu-kr-nile",
       "url": "https://www.nile.or.kr/",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.nile.or.kr/index.do"
+      "status": "needs-review"
     },
     {
       "id": "edu-kr-kocw",
@@ -1266,8 +1265,7 @@
     {
       "id": "art-cn-dpm",
       "url": "https://www.dpm.org.cn/",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "art-kr-mmca",
