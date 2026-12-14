@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-13T16:07:59.186Z",
+  "checkedAt": "2026-12-14T17:35:49.742Z",
   "count": 315,
-  "reachable": 305,
-  "needsReview": 10,
+  "reachable": 304,
+  "needsReview": 11,
   "results": [
     {
       "id": "newneek",
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=060e486f-44d8-4800-a9cb-016c914ef202"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=38c34e0c-2b31-44c1-bf58-641ae2fcbad4"
     },
     {
       "id": "nomadicmatt",
@@ -427,9 +427,8 @@
     {
       "id": "library-of-congress",
       "url": "https://www.loc.gov/rss/",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.loc.gov/subscribe/"
+      "status": "needs-review",
+      "httpStatus": 503
     },
     {
       "id": "smithsonian-natural-history",
@@ -810,9 +809,8 @@
     {
       "id": "ind-pharma-de-pei",
       "url": "https://www.pei.de/EN/home/home-node.html",
-      "status": "needs-review",
-      "httpStatus": 400,
-      "finalUrl": "https://www.pei.de/error_path/400.html?al_req_id=ax7CNNGLg39gc90SRdvQUgAAAdM"
+      "status": "reachable",
+      "httpStatus": 403
     },
     {
       "id": "ind-pharma-uk-mhra",
@@ -932,8 +930,7 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1322,7 +1319,7 @@
       "id": "cat-news-kr-yonhap",
       "url": "https://www.yna.co.kr/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 405
     },
     {
       "id": "cat-news-kr-kbs",
