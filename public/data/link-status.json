@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-14T17:35:49.742Z",
+  "checkedAt": "2026-12-15T21:49:03.926Z",
   "count": 315,
-  "reachable": 304,
-  "needsReview": 11,
+  "reachable": 305,
+  "needsReview": 10,
   "results": [
     {
       "id": "newneek",
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=38c34e0c-2b31-44c1-bf58-641ae2fcbad4"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=484e1f25-4094-4243-a874-4efdb1a8a421"
     },
     {
       "id": "nomadicmatt",
@@ -427,8 +427,9 @@
     {
       "id": "library-of-congress",
       "url": "https://www.loc.gov/rss/",
-      "status": "needs-review",
-      "httpStatus": 503
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.loc.gov/subscribe/"
     },
     {
       "id": "smithsonian-natural-history",
@@ -1262,7 +1263,8 @@
     {
       "id": "art-cn-dpm",
       "url": "https://www.dpm.org.cn/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "art-kr-mmca",
@@ -1319,7 +1321,7 @@
       "id": "cat-news-kr-yonhap",
       "url": "https://www.yna.co.kr/",
       "status": "reachable",
-      "httpStatus": 405
+      "httpStatus": 200
     },
     {
       "id": "cat-news-kr-kbs",
@@ -1512,8 +1514,7 @@
     {
       "id": "cat-law-kr-law",
       "url": "https://www.law.go.kr/",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "cat-law-kr-assembly",
