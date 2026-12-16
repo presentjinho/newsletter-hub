@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-15T21:49:03.926Z",
+  "checkedAt": "2026-12-16T13:34:16.489Z",
   "count": 315,
-  "reachable": 305,
-  "needsReview": 10,
+  "reachable": 306,
+  "needsReview": 9,
   "results": [
     {
       "id": "newneek",
@@ -240,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=484e1f25-4094-4243-a874-4efdb1a8a421"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=83986277-3a46-47ef-a0a0-93de9e6693c9"
     },
     {
       "id": "nomadicmatt",
@@ -785,7 +785,7 @@
       "id": "ind-fash-uk-drapers",
       "url": "https://www.drapersonline.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "ind-fash-jp-wwdj",
@@ -1514,7 +1514,8 @@
     {
       "id": "cat-law-kr-law",
       "url": "https://www.law.go.kr/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200
     },
     {
       "id": "cat-law-kr-assembly",
