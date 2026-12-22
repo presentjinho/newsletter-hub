@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-21T09:04:22.993Z",
+  "checkedAt": "2026-12-22T09:04:01.888Z",
   "count": 315,
-  "reachable": 305,
-  "needsReview": 10,
+  "reachable": 303,
+  "needsReview": 12,
   "results": [
     {
       "id": "newneek",
@@ -182,9 +182,7 @@
     {
       "id": "designdb",
       "url": "https://www.designdb.com/",
-      "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.designdb.com/?menuno=668"
+      "status": "needs-review"
     },
     {
       "id": "sciencetimes",
@@ -240,7 +238,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=fa5799fa-3178-49e9-9795-317441ebee57"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=610fd5f4-dfc8-4087-a0e3-27c437ae868a"
     },
     {
       "id": "nomadicmatt",
@@ -1051,7 +1049,7 @@
       "id": "edu-eu-futurelearn",
       "url": "https://www.futurelearn.com/",
       "status": "reachable",
-      "httpStatus": 403
+      "httpStatus": 200
     },
     {
       "id": "edu-eu-fun",
@@ -1262,8 +1260,7 @@
     {
       "id": "art-cn-dpm",
       "url": "https://www.dpm.org.cn/",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "art-kr-mmca",
