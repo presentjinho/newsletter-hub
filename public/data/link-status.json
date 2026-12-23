@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-22T09:04:01.888Z",
+  "checkedAt": "2026-12-23T08:55:01.583Z",
   "count": 315,
-  "reachable": 303,
-  "needsReview": 12,
+  "reachable": 302,
+  "needsReview": 13,
   "results": [
     {
       "id": "newneek",
@@ -182,7 +182,9 @@
     {
       "id": "designdb",
       "url": "https://www.designdb.com/",
-      "status": "needs-review"
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://www.designdb.com/?menuno=668"
     },
     {
       "id": "sciencetimes",
@@ -238,7 +240,7 @@
       "url": "https://www.nature.com/",
       "status": "reachable",
       "httpStatus": 200,
-      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=610fd5f4-dfc8-4087-a0e3-27c437ae868a"
+      "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature&code=43c6a11b-695a-4414-895e-21528517277f"
     },
     {
       "id": "nomadicmatt",
@@ -285,8 +287,7 @@
     {
       "id": "hrinsight",
       "url": "https://www.hrinsight.co.kr/",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "joseilbo",
@@ -783,7 +784,7 @@
       "id": "ind-fash-uk-drapers",
       "url": "https://www.drapersonline.com/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 403
     },
     {
       "id": "ind-fash-jp-wwdj",
@@ -929,8 +930,7 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "ind-ag-nl-wageningen",
