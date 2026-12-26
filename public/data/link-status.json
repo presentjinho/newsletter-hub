@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-25T09:08:20.976Z",
+  "checkedAt": "2026-12-26T08:47:33.319Z",
   "count": 315,
-  "reachable": 306,
-  "needsReview": 9,
+  "reachable": 302,
+  "needsReview": 13,
   "results": [
     {
       "id": "newneek",
@@ -103,8 +103,7 @@
     {
       "id": "hbr-tip",
       "url": "https://hbr.org/email-newsletters",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "folin",
@@ -207,8 +206,7 @@
     {
       "id": "newstravel",
       "url": "https://www.newstravel.co.kr/",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "kinolights",
@@ -293,8 +291,7 @@
       "id": "joseilbo",
       "url": "https://joseilbo.com/",
       "status": "reachable",
-      "httpStatus": 200,
-      "finalUrl": "https://www.joseilbo.com/index.php"
+      "httpStatus": 403
     },
     {
       "id": "ikpnews",
@@ -440,7 +437,7 @@
       "id": "nasa-official",
       "url": "https://www.nasa.gov/newsletters/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 429
     },
     {
       "id": "noaa-ocean-service",
@@ -828,7 +825,7 @@
       "id": "ind-space-us-nasa",
       "url": "https://www.nasa.gov/",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 429
     },
     {
       "id": "ind-space-fr-esa",
@@ -930,8 +927,7 @@
     {
       "id": "ind-ag-br-embrapa",
       "url": "https://www.embrapa.br/en",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review"
     },
     {
       "id": "ind-ag-nl-wageningen",
@@ -1412,7 +1408,8 @@
       "id": "cat-sci-eu-cern",
       "url": "https://home.cern/news",
       "status": "reachable",
-      "httpStatus": 200
+      "httpStatus": 200,
+      "finalUrl": "https://home.cern/news/"
     },
     {
       "id": "cat-tech-us-ars",
@@ -1527,7 +1524,7 @@
       "id": "cat-law-eu-eurlex",
       "url": "https://eur-lex.europa.eu/",
       "status": "reachable",
-      "httpStatus": 202
+      "httpStatus": 200
     },
     {
       "id": "cat-law-us-congress",
@@ -1924,8 +1921,8 @@
     {
       "id": "cat-lead-hbr-free",
       "url": "https://hbr.org/topic/subject/leadership",
-      "status": "reachable",
-      "httpStatus": 200
+      "status": "needs-review",
+      "httpStatus": 503
     },
     {
       "id": "cat-browse-pixiv",
